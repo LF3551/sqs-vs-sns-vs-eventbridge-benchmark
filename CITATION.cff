@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/LF3551/sqs-vs-sns-vs-eventbridge-benchmark"
 url: "https://www.alekseialeinikov.com/en/blog/topics/cloud/sqs-vs-sns-vs-eventbridge-cost-per-million-messages"
 license: MIT
-date-released: "2026-12-30"
+date-released: "2026-12-31"
 preferred-citation:
   type: article
   title: "SQS vs SNS vs EventBridge: One 1 MiB Message Is Billed as 16 Requests"
